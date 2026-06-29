@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global background */
+body {
+  @apply bg-gradient-to-br from-purple-100 via-blue-100 to-pink-100 min-h-screen;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
